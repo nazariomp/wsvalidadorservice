@@ -1,0 +1,43 @@
+C:\Users\Rene\Documents\WS Validacion\WSValidador\WindowsApplication1\bin\Release\WindowsApplication1.exe.config
+C:\Users\Rene\Documents\WS Validacion\WSValidador\WindowsApplication1\bin\Release\WindowsApplication1.exe
+C:\Users\Rene\Documents\WS Validacion\WSValidador\WindowsApplication1\bin\Release\WindowsApplication1.pdb
+C:\Users\Rene\Documents\WS Validacion\WSValidador\WindowsApplication1\bin\Release\WindowsApplication1.xml
+C:\Users\Rene\Documents\WS Validacion\WSValidador\WindowsApplication1\obj\Release\ResolveAssemblyReference.cache
+C:\Users\Rene\Documents\WS Validacion\WSValidador\WindowsApplication1\obj\Release\WindowsApplication1.Form1.resources
+C:\Users\Rene\Documents\WS Validacion\WSValidador\WindowsApplication1\obj\Release\WindowsApplication1.Resources.resources
+C:\Users\Rene\Documents\WS Validacion\WSValidador\WindowsApplication1\obj\Release\WindowsApplication1.vbproj.GenerateResource.Cache
+C:\Users\Rene\Documents\WS Validacion\WSValidador\WindowsApplication1\obj\Release\WindowsApplication1.exe
+C:\Users\Rene\Documents\WS Validacion\WSValidador\WindowsApplication1\obj\Release\WindowsApplication1.xml
+C:\Users\Rene\Documents\WS Validacion\WSValidador\WindowsApplication1\obj\Release\WindowsApplication1.pdb
+D:\MisDocumentos\Proyectos\WSValidador\WindowsApplication1\bin\Release\WindowsApplication1.exe.config
+D:\MisDocumentos\Proyectos\WSValidador\WindowsApplication1\bin\Release\WindowsApplication1.exe
+D:\MisDocumentos\Proyectos\WSValidador\WindowsApplication1\bin\Release\WindowsApplication1.pdb
+D:\MisDocumentos\Proyectos\WSValidador\WindowsApplication1\bin\Release\WindowsApplication1.xml
+D:\MisDocumentos\Proyectos\WSValidador\WindowsApplication1\obj\Release\ResolveAssemblyReference.cache
+D:\MisDocumentos\Proyectos\WSValidador\WindowsApplication1\obj\Release\WindowsApplication1.Form1.resources
+D:\MisDocumentos\Proyectos\WSValidador\WindowsApplication1\obj\Release\WindowsApplication1.Resources.resources
+D:\MisDocumentos\Proyectos\WSValidador\WindowsApplication1\obj\Release\WindowsApplication1.vbproj.GenerateResource.Cache
+D:\MisDocumentos\Proyectos\WSValidador\WindowsApplication1\obj\Release\WindowsApplication1.exe
+D:\MisDocumentos\Proyectos\WSValidador\WindowsApplication1\obj\Release\WindowsApplication1.xml
+D:\MisDocumentos\Proyectos\WSValidador\WindowsApplication1\obj\Release\WindowsApplication1.pdb
+G:\MisDocumentos\Proyectos\WSValidador\WindowsApplication1\bin\Release\WindowsApplication1.exe.config
+G:\MisDocumentos\Proyectos\WSValidador\WindowsApplication1\bin\Release\WindowsApplication1.exe
+G:\MisDocumentos\Proyectos\WSValidador\WindowsApplication1\bin\Release\WindowsApplication1.pdb
+G:\MisDocumentos\Proyectos\WSValidador\WindowsApplication1\bin\Release\WindowsApplication1.xml
+G:\MisDocumentos\Proyectos\WSValidador\WindowsApplication1\obj\Release\ResolveAssemblyReference.cache
+G:\MisDocumentos\Proyectos\WSValidador\WindowsApplication1\obj\Release\WindowsApplication1.Form1.resources
+G:\MisDocumentos\Proyectos\WSValidador\WindowsApplication1\obj\Release\WindowsApplication1.Resources.resources
+G:\MisDocumentos\Proyectos\WSValidador\WindowsApplication1\obj\Release\WindowsApplication1.vbproj.GenerateResource.Cache
+G:\MisDocumentos\Proyectos\WSValidador\WindowsApplication1\obj\Release\WindowsApplication1.exe
+G:\MisDocumentos\Proyectos\WSValidador\WindowsApplication1\obj\Release\WindowsApplication1.xml
+G:\MisDocumentos\Proyectos\WSValidador\WindowsApplication1\obj\Release\WindowsApplication1.pdb
+C:\Users\carellano\Documents\Proyectos\WSValidador\WindowsApplication1\bin\Release\WindowsApplication1.exe.config
+C:\Users\carellano\Documents\Proyectos\WSValidador\WindowsApplication1\obj\Release\WindowsApplication1.exe
+C:\Users\carellano\Documents\Proyectos\WSValidador\WindowsApplication1\obj\Release\WindowsApplication1.xml
+C:\Users\carellano\Documents\Proyectos\WSValidador\WindowsApplication1\obj\Release\WindowsApplication1.pdb
+C:\Users\carellano\Documents\Proyectos\WSValidador\WindowsApplication1\bin\Release\WindowsApplication1.exe
+C:\Users\carellano\Documents\Proyectos\WSValidador\WindowsApplication1\bin\Release\WindowsApplication1.pdb
+C:\Users\carellano\Documents\Proyectos\WSValidador\WindowsApplication1\bin\Release\WindowsApplication1.xml
+C:\Users\carellano\Documents\Proyectos\WSValidador\WindowsApplication1\obj\Release\WindowsApplication1.Form1.resources
+C:\Users\carellano\Documents\Proyectos\WSValidador\WindowsApplication1\obj\Release\WindowsApplication1.Resources.resources
+C:\Users\carellano\Documents\Proyectos\WSValidador\WindowsApplication1\obj\Release\WindowsApplication1.vbproj.GenerateResource.Cache

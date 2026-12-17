@@ -1,0 +1,144 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<!--
+This file is used by the publish/package process of your Web project. You can customize the behavior of this process
+by editing this MSBuild file. In order to learn more about this please visit http://go.microsoft.com/fwlink/?LinkID=208121. 
+-->
+<Project ToolsVersion="4.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <PropertyGroup>
+    <TimeStampOfAssociatedLegacyPublishXmlFile>2016-08-30T23:09:16.7112540-05:00</TimeStampOfAssociatedLegacyPublishXmlFile>
+  </PropertyGroup>
+  <ItemGroup>
+    <File Include="bin/ChilkatDotNet2.dll">
+      <publishTime>07/15/2015 11:07:30</publishTime>
+    </File>
+    <File Include="bin/SelloDigital.dll">
+      <publishTime>07/15/2015 11:07:28</publishTime>
+    </File>
+    <File Include="bin/WSUpgrade.dll">
+      <publishTime>02/02/2018 11:04:19</publishTime>
+    </File>
+    <File Include="bin/WSUpgrade.xml">
+      <publishTime>02/02/2018 11:04:19</publishTime>
+    </File>
+    <File Include="bin/WSUpgrade.XmlSerializers.dll">
+      <publishTime>02/02/2018 11:04:19</publishTime>
+    </File>
+    <File Include="bin/WSValidador.dll">
+      <publishTime>02/02/2018 11:04:16</publishTime>
+    </File>
+    <File Include="bin/WSValidador.XmlSerializers.dll">
+      <publishTime>02/02/2018 11:04:17</publishTime>
+    </File>
+    <File Include="DLLS/ChilkatDotNet2.dll">
+      <publishTime>07/15/2015 11:07:30</publishTime>
+    </File>
+    <File Include="Files/aerolineas.xslt">
+      <publishTime>09/01/2016 14:56:24</publishTime>
+    </File>
+    <File Include="Files/cadenaoriginal_2_0.xslt">
+      <publishTime>09/01/2016 14:56:24</publishTime>
+    </File>
+    <File Include="Files/cadenaoriginal_2_2.xslt">
+      <publishTime>09/01/2016 14:56:24</publishTime>
+    </File>
+    <File Include="Files/cadenaoriginal_3_0.xslt">
+      <publishTime>09/01/2016 14:56:25</publishTime>
+    </File>
+    <File Include="Files/cadenaoriginal_3_2.xslt">
+      <publishTime>09/01/2016 14:56:26</publishTime>
+    </File>
+    <File Include="Files/cadenaoriginal_3_3.xslt">
+      <publishTime>07/07/2017 02:40:53</publishTime>
+    </File>
+    <File Include="Files/cadenaoriginal_TFD_1_0.xslt">
+      <publishTime>09/01/2016 14:56:26</publishTime>
+    </File>
+    <File Include="Files/cadenaoriginal_TFD_1_1.xslt">
+      <publishTime>06/22/2017 22:19:29</publishTime>
+    </File>
+    <File Include="Files/CFDIRegistroFiscal.xslt">
+      <publishTime>09/01/2016 14:56:26</publishTime>
+    </File>
+    <File Include="Files/consumodecombustibles.xslt">
+      <publishTime>09/01/2016 14:56:26</publishTime>
+    </File>
+    <File Include="Files/detallista.xslt">
+      <publishTime>09/01/2016 14:56:26</publishTime>
+    </File>
+    <File Include="Files/divisas.xslt">
+      <publishTime>09/01/2016 14:56:26</publishTime>
+    </File>
+    <File Include="Files/donat.xslt">
+      <publishTime>09/01/2016 14:56:26</publishTime>
+    </File>
+    <File Include="Files/donat11.xslt">
+      <publishTime>09/01/2016 14:56:26</publishTime>
+    </File>
+    <File Include="Files/ecb.xslt">
+      <publishTime>09/01/2016 14:56:26</publishTime>
+    </File>
+    <File Include="Files/ecc.xslt">
+      <publishTime>09/01/2016 14:56:26</publishTime>
+    </File>
+    <File Include="Files/iedu.xslt">
+      <publishTime>09/01/2016 14:56:26</publishTime>
+    </File>
+    <File Include="Files/implocal.xslt">
+      <publishTime>09/01/2016 14:56:26</publishTime>
+    </File>
+    <File Include="Files/leyendasFisc.xslt">
+      <publishTime>09/01/2016 14:56:26</publishTime>
+    </File>
+    <File Include="Files/nomina11.xslt">
+      <publishTime>09/01/2016 14:56:26</publishTime>
+    </File>
+    <File Include="Files/notariospublicos.xslt">
+      <publishTime>09/01/2016 14:56:26</publishTime>
+    </File>
+    <File Include="Files/pagoenespecie.xslt">
+      <publishTime>09/01/2016 14:56:26</publishTime>
+    </File>
+    <File Include="Files/Pagos10.xslt">
+      <publishTime>10/19/2017 16:40:16</publishTime>
+    </File>
+    <File Include="Files/pfic.xslt">
+      <publishTime>09/01/2016 14:56:26</publishTime>
+    </File>
+    <File Include="Files/psgcfdsp.xslt">
+      <publishTime>09/01/2016 14:56:26</publishTime>
+    </File>
+    <File Include="Files/psgecfd.xslt">
+      <publishTime>09/01/2016 14:56:26</publishTime>
+    </File>
+    <File Include="Files/spei.xslt">
+      <publishTime>09/01/2016 14:56:26</publishTime>
+    </File>
+    <File Include="Files/terceros.xslt">
+      <publishTime>09/01/2016 14:56:26</publishTime>
+    </File>
+    <File Include="Files/terceros11.xslt">
+      <publishTime>09/01/2016 14:56:26</publishTime>
+    </File>
+    <File Include="Files/TuristaPasajeroExtranjero.xslt">
+      <publishTime>09/01/2016 14:56:26</publishTime>
+    </File>
+    <File Include="Files/utilerias.xslt">
+      <publishTime>09/01/2016 14:56:26</publishTime>
+    </File>
+    <File Include="Files/valesdedespensa.xslt">
+      <publishTime>09/01/2016 14:56:26</publishTime>
+    </File>
+    <File Include="Files/ventavehiculos.xslt">
+      <publishTime>09/01/2016 14:56:26</publishTime>
+    </File>
+    <File Include="Files/ventavehiculos11.xslt">
+      <publishTime>09/01/2016 14:56:26</publishTime>
+    </File>
+    <File Include="servicioValidacion.asmx">
+      <publishTime>07/15/2015 11:07:28</publishTime>
+    </File>
+    <File Include="Web.config">
+      <publishTime>01/26/2018 23:58:48</publishTime>
+    </File>
+  </ItemGroup>
+</Project>

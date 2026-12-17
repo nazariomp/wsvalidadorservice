@@ -1,0 +1,46 @@
+<publishData>
+  <publishTarget publishUrl="C:\Users\carellano\Desktop\WSValidador\">
+    <file relUrl="Files/donat.xslt" publishTime="07/15/2015 11:07:30" />
+    <file relUrl="bin/WSValidador.pdb" publishTime="10/15/2015 12:15:38" />
+    <file relUrl="bin/ChilkatDotNet2.dll" publishTime="07/15/2015 11:07:30" />
+    <file relUrl="Web.config" publishTime="10/15/2015 11:26:26" />
+    <file relUrl="Files/implocal.xslt" publishTime="07/15/2015 11:07:30" />
+    <file relUrl="servicioValidacion.asmx" publishTime="07/15/2015 11:07:28" />
+    <file relUrl="Files/ecb.xslt" publishTime="07/15/2015 11:07:30" />
+    <file relUrl="Files/divisas.xslt" publishTime="07/15/2015 11:07:30" />
+    <file relUrl="Files/psgecfd.xslt" publishTime="07/15/2015 11:07:30" />
+    <file relUrl="Files/cadenaoriginal_2_0.xslt" publishTime="07/15/2015 11:07:30" />
+    <file relUrl="Files/cadenaoriginal_3_0.xslt" publishTime="07/15/2015 11:07:30" />
+    <file relUrl="Files/detallista.xslt" publishTime="07/15/2015 11:07:30" />
+    <file relUrl="bin/WSValidador.XmlSerializers.dll" publishTime="10/15/2015 12:15:41" />
+    <file relUrl="bin/SelloDigital.dll" publishTime="07/15/2015 11:07:30" />
+    <file relUrl="Files/terceros.xslt" publishTime="07/15/2015 11:07:30" />
+    <file relUrl="DLLS/SelloDigital.dll" publishTime="07/15/2015 11:07:30" />
+    <file relUrl="bin/WSValidador.dll" publishTime="10/15/2015 12:15:38" />
+    <file relUrl="Files/ecc.xslt" publishTime="07/15/2015 11:07:30" />
+    <file relUrl="Files/utilerias.xslt" publishTime="07/15/2015 11:07:30" />
+    <file relUrl="DLLS/ChilkatDotNet2.dll" publishTime="07/15/2015 11:07:30" />
+  </publishTarget>
+  <publishTarget publishUrl="C:\Users\carellano\Desktop\WSValidadorUpgrade\">
+    <file relUrl="Files/donat.xslt" publishTime="07/15/2015 11:07:30" />
+    <file relUrl="bin/WSValidador.pdb" publishTime="10/15/2015 10:56:06" />
+    <file relUrl="bin/ChilkatDotNet2.dll" publishTime="07/15/2015 11:07:30" />
+    <file relUrl="Web.config" publishTime="10/14/2015 18:53:52" />
+    <file relUrl="Files/implocal.xslt" publishTime="07/15/2015 11:07:30" />
+    <file relUrl="servicioValidacion.asmx" publishTime="07/15/2015 11:07:28" />
+    <file relUrl="Files/ecb.xslt" publishTime="07/15/2015 11:07:30" />
+    <file relUrl="Files/divisas.xslt" publishTime="07/15/2015 11:07:30" />
+    <file relUrl="Files/psgecfd.xslt" publishTime="07/15/2015 11:07:30" />
+    <file relUrl="Files/cadenaoriginal_2_0.xslt" publishTime="07/15/2015 11:07:30" />
+    <file relUrl="Files/cadenaoriginal_3_0.xslt" publishTime="07/15/2015 11:07:30" />
+    <file relUrl="Files/detallista.xslt" publishTime="07/15/2015 11:07:30" />
+    <file relUrl="bin/WSValidador.XmlSerializers.dll" publishTime="10/15/2015 10:56:09" />
+    <file relUrl="bin/SelloDigital.dll" publishTime="07/15/2015 11:07:30" />
+    <file relUrl="Files/terceros.xslt" publishTime="07/15/2015 11:07:30" />
+    <file relUrl="DLLS/SelloDigital.dll" publishTime="07/15/2015 11:07:30" />
+    <file relUrl="bin/WSValidador.dll" publishTime="10/15/2015 10:56:06" />
+    <file relUrl="Files/ecc.xslt" publishTime="07/15/2015 11:07:30" />
+    <file relUrl="Files/utilerias.xslt" publishTime="07/15/2015 11:07:30" />
+    <file relUrl="DLLS/ChilkatDotNet2.dll" publishTime="07/15/2015 11:07:30" />
+  </publishTarget>
+</publishData>

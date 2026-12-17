@@ -1,0 +1,44 @@
+C:\Users\Rene\Documents\WS Validacion\WSValidador\WSValidador\bin\WSValidador.dll
+C:\Users\Rene\Documents\WS Validacion\WSValidador\WSValidador\bin\WSValidador.XmlSerializers.dll
+C:\Users\Rene\Documents\WS Validacion\WSValidador\WSValidador\bin\WSValidador.pdb
+C:\Users\Rene\Documents\WS Validacion\WSValidador\WSValidador\bin\ChilkatDotNet2.dll
+C:\Users\Rene\Documents\WS Validacion\WSValidador\WSValidador\bin\SelloDigital.dll
+C:\Users\Rene\Documents\WS Validacion\WSValidador\WSValidador\obj\Release\ResolveAssemblyReference.cache
+C:\Users\Rene\Documents\WS Validacion\WSValidador\WSValidador\obj\Release\WSValidador.Resources.resources
+C:\Users\Rene\Documents\WS Validacion\WSValidador\WSValidador\obj\Release\WSValidador.vbproj.GenerateResource.Cache
+C:\Users\Rene\Documents\WS Validacion\WSValidador\WSValidador\obj\Release\WSValidador.dll
+C:\Users\Rene\Documents\WS Validacion\WSValidador\WSValidador\obj\Release\WSValidador.pdb
+C:\Users\Rene\Documents\WS Validacion\WSValidador\WSValidador\obj\Release\WSValidador.XmlSerializers.dll
+C:\Users\Rene\Documents\Proyectos Endorse\WS Validacion\WSValidador\WSValidador\bin\WSValidador.dll
+C:\Users\Rene\Documents\Proyectos Endorse\WS Validacion\WSValidador\WSValidador\bin\WSValidador.XmlSerializers.dll
+C:\Users\Rene\Documents\Proyectos Endorse\WS Validacion\WSValidador\WSValidador\bin\WSValidador.pdb
+C:\Users\Rene\Documents\Proyectos Endorse\WS Validacion\WSValidador\WSValidador\bin\ChilkatDotNet2.dll
+C:\Users\Rene\Documents\Proyectos Endorse\WS Validacion\WSValidador\WSValidador\bin\SelloDigital.dll
+C:\Users\Rene\Documents\Proyectos Endorse\WS Validacion\WSValidador\WSValidador\obj\Release\ResolveAssemblyReference.cache
+C:\Users\Rene\Documents\Proyectos Endorse\WS Validacion\WSValidador\WSValidador\obj\Release\WSValidador.Resources.resources
+C:\Users\Rene\Documents\Proyectos Endorse\WS Validacion\WSValidador\WSValidador\obj\Release\WSValidador.vbproj.GenerateResource.Cache
+C:\Users\Rene\Documents\Proyectos Endorse\WS Validacion\WSValidador\WSValidador\obj\Release\WSValidador.dll
+C:\Users\Rene\Documents\Proyectos Endorse\WS Validacion\WSValidador\WSValidador\obj\Release\WSValidador.pdb
+C:\Users\Rene\Documents\Proyectos Endorse\WS Validacion\WSValidador\WSValidador\obj\Release\WSValidador.XmlSerializers.dll
+D:\MisDocumentos\Proyectos\WSValidador\WSValidador\bin\WSValidador.dll
+D:\MisDocumentos\Proyectos\WSValidador\WSValidador\bin\WSValidador.XmlSerializers.dll
+D:\MisDocumentos\Proyectos\WSValidador\WSValidador\bin\WSValidador.pdb
+D:\MisDocumentos\Proyectos\WSValidador\WSValidador\bin\ChilkatDotNet2.dll
+D:\MisDocumentos\Proyectos\WSValidador\WSValidador\bin\SelloDigital.dll
+D:\MisDocumentos\Proyectos\WSValidador\WSValidador\obj\Release\ResolveAssemblyReference.cache
+D:\MisDocumentos\Proyectos\WSValidador\WSValidador\obj\Release\WSValidador.Resources.resources
+D:\MisDocumentos\Proyectos\WSValidador\WSValidador\obj\Release\WSValidador.vbproj.GenerateResource.Cache
+D:\MisDocumentos\Proyectos\WSValidador\WSValidador\obj\Release\WSValidador.dll
+D:\MisDocumentos\Proyectos\WSValidador\WSValidador\obj\Release\WSValidador.pdb
+D:\MisDocumentos\Proyectos\WSValidador\WSValidador\obj\Release\WSValidador.XmlSerializers.dll
+C:\Users\carellano\Documents\Proyectos\WSValidador\WSValidador\bin\WSValidador.dll
+C:\Users\carellano\Documents\Proyectos\WSValidador\WSValidador\bin\WSValidador.XmlSerializers.dll
+C:\Users\carellano\Documents\Proyectos\WSValidador\WSValidador\bin\WSValidador.pdb
+C:\Users\carellano\Documents\Proyectos\WSValidador\WSValidador\bin\ChilkatDotNet2.dll
+C:\Users\carellano\Documents\Proyectos\WSValidador\WSValidador\bin\SelloDigital.dll
+C:\Users\carellano\Documents\Proyectos\WSValidador\WSValidador\obj\Release\WSValidador.Resources.resources
+C:\Users\carellano\Documents\Proyectos\WSValidador\WSValidador\obj\Release\WSValidador.vbproj.GenerateResource.Cache
+C:\Users\carellano\Documents\Proyectos\WSValidador\WSValidador\obj\Release\WSValidador.dll
+C:\Users\carellano\Documents\Proyectos\WSValidador\WSValidador\obj\Release\WSValidador.pdb
+C:\Users\carellano\Documents\Proyectos\WSValidador\WSValidador\obj\Release\WSValidador.XmlSerializers.dll
+C:\Users\carellano\Documents\Proyectos\WSValidador\WSValidador\obj\Release\WSValidador.vbprojResolveAssemblyReference.cache

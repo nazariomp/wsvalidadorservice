@@ -1,0 +1,45 @@
+D:\MisDocumentos\Proyectos\WSValidador\WindowsApplication1\bin\Debug\WindowsApplication1.exe.config
+D:\MisDocumentos\Proyectos\WSValidador\WindowsApplication1\bin\Debug\WindowsApplication1.exe
+D:\MisDocumentos\Proyectos\WSValidador\WindowsApplication1\bin\Debug\WindowsApplication1.pdb
+D:\MisDocumentos\Proyectos\WSValidador\WindowsApplication1\bin\Debug\WindowsApplication1.xml
+D:\MisDocumentos\Proyectos\WSValidador\WindowsApplication1\obj\Debug\ResolveAssemblyReference.cache
+D:\MisDocumentos\Proyectos\WSValidador\WindowsApplication1\obj\Debug\WindowsApplication1.Form1.resources
+D:\MisDocumentos\Proyectos\WSValidador\WindowsApplication1\obj\Debug\WindowsApplication1.Resources.resources
+D:\MisDocumentos\Proyectos\WSValidador\WindowsApplication1\obj\Debug\WindowsApplication1.vbproj.GenerateResource.Cache
+D:\MisDocumentos\Proyectos\WSValidador\WindowsApplication1\obj\Debug\WindowsApplication1.exe
+D:\MisDocumentos\Proyectos\WSValidador\WindowsApplication1\obj\Debug\WindowsApplication1.xml
+D:\MisDocumentos\Proyectos\WSValidador\WindowsApplication1\obj\Debug\WindowsApplication1.pdb
+G:\MisDocumentos\Proyectos\WSValidador\WindowsApplication1\bin\Debug\WindowsApplication1.exe.config
+G:\MisDocumentos\Proyectos\WSValidador\WindowsApplication1\obj\Debug\WindowsApplication1.exe
+G:\MisDocumentos\Proyectos\WSValidador\WindowsApplication1\obj\Debug\WindowsApplication1.xml
+G:\MisDocumentos\Proyectos\WSValidador\WindowsApplication1\obj\Debug\WindowsApplication1.pdb
+C:\Users\carellano\Documents\Proyectos\WSValidador\WindowsApplication1\bin\Debug\WindowsApplication1.exe.config
+C:\Users\carellano\Documents\Proyectos\WSValidador\WindowsApplication1\bin\Debug\WindowsApplication1.exe
+C:\Users\carellano\Documents\Proyectos\WSValidador\WindowsApplication1\bin\Debug\WindowsApplication1.pdb
+C:\Users\carellano\Documents\Proyectos\WSValidador\WindowsApplication1\bin\Debug\WindowsApplication1.xml
+C:\Users\carellano\Documents\Proyectos\WSValidador\WindowsApplication1\obj\Debug\WindowsApplication1.Form1.resources
+C:\Users\carellano\Documents\Proyectos\WSValidador\WindowsApplication1\obj\Debug\WindowsApplication1.Resources.resources
+C:\Users\carellano\Documents\Proyectos\WSValidador\WindowsApplication1\obj\Debug\WindowsApplication1.vbproj.GenerateResource.Cache
+C:\Users\carellano\Documents\Proyectos\WSValidador\WindowsApplication1\obj\Debug\WindowsApplication1.exe
+C:\Users\carellano\Documents\Proyectos\WSValidador\WindowsApplication1\obj\Debug\WindowsApplication1.xml
+C:\Users\carellano\Documents\Proyectos\WSValidador\WindowsApplication1\obj\Debug\WindowsApplication1.pdb
+C:\Proyectos Endorse\WSValidador\WindowsApplication1\bin\Debug\WindowsApplication1.exe.config
+C:\Proyectos Endorse\WSValidador\WindowsApplication1\obj\Debug\WindowsApplication1.exe
+C:\Proyectos Endorse\WSValidador\WindowsApplication1\obj\Debug\WindowsApplication1.xml
+C:\Proyectos Endorse\WSValidador\WindowsApplication1\obj\Debug\WindowsApplication1.pdb
+C:\Proyectos Endorse\WSValidador\WindowsApplication1\bin\Debug\WindowsApplication1.exe
+C:\Proyectos Endorse\WSValidador\WindowsApplication1\bin\Debug\WindowsApplication1.pdb
+C:\Proyectos Endorse\WSValidador\WindowsApplication1\bin\Debug\WindowsApplication1.xml
+C:\Proyectos Endorse\WSValidador\WindowsApplication1\obj\Debug\WindowsApplication1.Form1.resources
+C:\Proyectos Endorse\WSValidador\WindowsApplication1\obj\Debug\WindowsApplication1.Resources.resources
+C:\Proyectos Endorse\WSValidador\WindowsApplication1\obj\Debug\WindowsApplication1.vbproj.GenerateResource.Cache
+C:\GitLab\wsvalidadorservice\WindowsApplication1\bin\Debug\WindowsApplication1.exe.config
+C:\GitLab\wsvalidadorservice\WindowsApplication1\bin\Debug\WindowsApplication1.exe
+C:\GitLab\wsvalidadorservice\WindowsApplication1\bin\Debug\WindowsApplication1.pdb
+C:\GitLab\wsvalidadorservice\WindowsApplication1\bin\Debug\WindowsApplication1.xml
+C:\GitLab\wsvalidadorservice\WindowsApplication1\obj\Debug\WindowsApplication1.Form1.resources
+C:\GitLab\wsvalidadorservice\WindowsApplication1\obj\Debug\WindowsApplication1.Resources.resources
+C:\GitLab\wsvalidadorservice\WindowsApplication1\obj\Debug\WindowsApplication1.vbproj.GenerateResource.Cache
+C:\GitLab\wsvalidadorservice\WindowsApplication1\obj\Debug\WindowsApplication1.exe
+C:\GitLab\wsvalidadorservice\WindowsApplication1\obj\Debug\WindowsApplication1.xml
+C:\GitLab\wsvalidadorservice\WindowsApplication1\obj\Debug\WindowsApplication1.pdb

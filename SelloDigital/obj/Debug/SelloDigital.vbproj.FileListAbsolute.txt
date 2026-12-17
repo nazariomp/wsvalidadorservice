@@ -1,0 +1,30 @@
+C:\Users\carellano\Documents\Proyectos\WSValidador\SelloDigital\bin\Debug\SelloDigital.dll
+C:\Users\carellano\Documents\Proyectos\WSValidador\SelloDigital\bin\Debug\SelloDigital.pdb
+C:\Users\carellano\Documents\Proyectos\WSValidador\SelloDigital\bin\Debug\SelloDigital.xml
+C:\Users\carellano\Documents\Proyectos\WSValidador\SelloDigital\bin\Debug\ChilkatDotNet2.dll
+C:\Users\carellano\Documents\Proyectos\WSValidador\SelloDigital\obj\Debug\SelloDigital.vbprojResolveAssemblyReference.cache
+C:\Users\carellano\Documents\Proyectos\WSValidador\SelloDigital\obj\Debug\SelloDigital.Resources.resources
+C:\Users\carellano\Documents\Proyectos\WSValidador\SelloDigital\obj\Debug\SelloDigital.vbproj.GenerateResource.Cache
+C:\Users\carellano\Documents\Proyectos\WSValidador\SelloDigital\obj\Debug\SelloDigital.dll
+C:\Users\carellano\Documents\Proyectos\WSValidador\SelloDigital\obj\Debug\SelloDigital.xml
+C:\Users\carellano\Documents\Proyectos\WSValidador\SelloDigital\obj\Debug\SelloDigital.pdb
+C:\Proyectos Endorse\WSValidador\SelloDigital\bin\Debug\SelloDigital.dll
+C:\Proyectos Endorse\WSValidador\SelloDigital\bin\Debug\SelloDigital.pdb
+C:\Proyectos Endorse\WSValidador\SelloDigital\bin\Debug\SelloDigital.xml
+C:\Proyectos Endorse\WSValidador\SelloDigital\bin\Debug\ChilkatDotNet2.dll
+C:\Proyectos Endorse\WSValidador\SelloDigital\obj\Debug\SelloDigital.vbprojResolveAssemblyReference.cache
+C:\Proyectos Endorse\WSValidador\SelloDigital\obj\Debug\SelloDigital.Resources.resources
+C:\Proyectos Endorse\WSValidador\SelloDigital\obj\Debug\SelloDigital.vbproj.GenerateResource.Cache
+C:\Proyectos Endorse\WSValidador\SelloDigital\obj\Debug\SelloDigital.dll
+C:\Proyectos Endorse\WSValidador\SelloDigital\obj\Debug\SelloDigital.xml
+C:\Proyectos Endorse\WSValidador\SelloDigital\obj\Debug\SelloDigital.pdb
+C:\GitLab\wsvalidadorservice\SelloDigital\bin\Debug\SelloDigital.dll
+C:\GitLab\wsvalidadorservice\SelloDigital\bin\Debug\SelloDigital.pdb
+C:\GitLab\wsvalidadorservice\SelloDigital\bin\Debug\SelloDigital.xml
+C:\GitLab\wsvalidadorservice\SelloDigital\bin\Debug\ChilkatDotNet2.dll
+C:\GitLab\wsvalidadorservice\SelloDigital\obj\Debug\SelloDigital.vbprojResolveAssemblyReference.cache
+C:\GitLab\wsvalidadorservice\SelloDigital\obj\Debug\SelloDigital.Resources.resources
+C:\GitLab\wsvalidadorservice\SelloDigital\obj\Debug\SelloDigital.vbproj.GenerateResource.Cache
+C:\GitLab\wsvalidadorservice\SelloDigital\obj\Debug\SelloDigital.dll
+C:\GitLab\wsvalidadorservice\SelloDigital\obj\Debug\SelloDigital.xml
+C:\GitLab\wsvalidadorservice\SelloDigital\obj\Debug\SelloDigital.pdb

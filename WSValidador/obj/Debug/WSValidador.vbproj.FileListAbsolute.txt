@@ -1,0 +1,45 @@
+D:\MisDocumentos\Proyectos\WSValidador\WSValidador\bin\WSValidador.dll
+D:\MisDocumentos\Proyectos\WSValidador\WSValidador\bin\WSValidador.pdb
+D:\MisDocumentos\Proyectos\WSValidador\WSValidador\bin\ChilkatDotNet2.dll
+D:\MisDocumentos\Proyectos\WSValidador\WSValidador\bin\SelloDigital.dll
+D:\MisDocumentos\Proyectos\WSValidador\WSValidador\obj\Debug\ResolveAssemblyReference.cache
+D:\MisDocumentos\Proyectos\WSValidador\WSValidador\obj\Debug\WSValidador.Resources.resources
+D:\MisDocumentos\Proyectos\WSValidador\WSValidador\obj\Debug\WSValidador.vbproj.GenerateResource.Cache
+D:\MisDocumentos\Proyectos\WSValidador\WSValidador\obj\Debug\WSValidador.dll
+D:\MisDocumentos\Proyectos\WSValidador\WSValidador\obj\Debug\WSValidador.pdb
+C:\Users\carellano\Documents\Proyectos\WSValidador\WSValidador\bin\WSValidador.dll
+C:\Users\carellano\Documents\Proyectos\WSValidador\WSValidador\bin\WSValidador.pdb
+C:\Users\carellano\Documents\Proyectos\WSValidador\WSValidador\bin\ChilkatDotNet2.dll
+C:\Users\carellano\Documents\Proyectos\WSValidador\WSValidador\bin\SelloDigital.dll
+C:\Users\carellano\Documents\Proyectos\WSValidador\WSValidador\obj\Debug\WSValidador.Resources.resources
+C:\Users\carellano\Documents\Proyectos\WSValidador\WSValidador\obj\Debug\WSValidador.vbproj.GenerateResource.Cache
+C:\Users\carellano\Documents\Proyectos\WSValidador\WSValidador\obj\Debug\WSValidador.dll
+C:\Users\carellano\Documents\Proyectos\WSValidador\WSValidador\obj\Debug\WSValidador.pdb
+C:\Users\carellano\Documents\Proyectos\WSValidador\WSValidador\obj\Debug\WSValidador.vbprojResolveAssemblyReference.cache
+C:\Proyectos Endorse\WSValidador\WSValidador\bin\WSValidador.dll
+C:\Proyectos Endorse\WSValidador\WSValidador\bin\WSValidador.pdb
+C:\Proyectos Endorse\WSValidador\WSValidador\bin\ChilkatDotNet2.dll
+C:\Proyectos Endorse\WSValidador\WSValidador\bin\SelloDigital.dll
+C:\Proyectos Endorse\WSValidador\WSValidador\obj\Debug\WSValidador.vbprojResolveAssemblyReference.cache
+C:\Proyectos Endorse\WSValidador\WSValidador\obj\Debug\WSValidador.Resources.resources
+C:\Proyectos Endorse\WSValidador\WSValidador\obj\Debug\WSValidador.vbproj.GenerateResource.Cache
+C:\Proyectos Endorse\WSValidador\WSValidador\obj\Debug\WSValidador.dll
+C:\Proyectos Endorse\WSValidador\WSValidador\obj\Debug\WSValidador.pdb
+C:\GitLab\wsvalidador\WSValidador\bin\WSValidador.dll
+C:\GitLab\wsvalidador\WSValidador\bin\WSValidador.pdb
+C:\GitLab\wsvalidador\WSValidador\bin\ChilkatDotNet2.dll
+C:\GitLab\wsvalidador\WSValidador\bin\SelloDigital.dll
+C:\GitLab\wsvalidador\WSValidador\obj\Debug\WSValidador.vbprojResolveAssemblyReference.cache
+C:\GitLab\wsvalidador\WSValidador\obj\Debug\WSValidador.Resources.resources
+C:\GitLab\wsvalidador\WSValidador\obj\Debug\WSValidador.vbproj.GenerateResource.Cache
+C:\GitLab\wsvalidador\WSValidador\obj\Debug\WSValidador.dll
+C:\GitLab\wsvalidador\WSValidador\obj\Debug\WSValidador.pdb
+C:\GitLab\wsvalidadorservice\WSValidador\bin\WSValidador.dll
+C:\GitLab\wsvalidadorservice\WSValidador\bin\WSValidador.pdb
+C:\GitLab\wsvalidadorservice\WSValidador\bin\ChilkatDotNet2.dll
+C:\GitLab\wsvalidadorservice\WSValidador\bin\SelloDigital.dll
+C:\GitLab\wsvalidadorservice\WSValidador\obj\Debug\WSValidador.Resources.resources
+C:\GitLab\wsvalidadorservice\WSValidador\obj\Debug\WSValidador.vbproj.GenerateResource.Cache
+C:\GitLab\wsvalidadorservice\WSValidador\obj\Debug\WSValidador.dll
+C:\GitLab\wsvalidadorservice\WSValidador\obj\Debug\WSValidador.pdb
+C:\GitLab\wsvalidadorservice\WSValidador\obj\Debug\WSValidador.vbprojResolveAssemblyReference.cache

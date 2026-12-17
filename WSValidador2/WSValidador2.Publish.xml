@@ -1,0 +1,24 @@
+<publishData>
+  <publishTarget publishUrl="C:\Users\carellano\Desktop\WSValidarUpgrade\WSValidar2\">
+    <file relUrl="servicioValidacion.asmx" publishTime="07/15/2015 11:07:30" />
+    <file relUrl="bin/CER/00001000000201748120.cer" publishTime="03/10/2016 13:58:08" />
+    <file relUrl="bin/WSValidador2.dll" publishTime="03/15/2016 13:03:46" />
+    <file relUrl="Web.config" publishTime="03/15/2016 13:03:41" />
+    <file relUrl="bin/WSValidador2.xml" publishTime="03/15/2016 13:03:46" />
+    <file relUrl="bin/WSValidador2.pdb" publishTime="03/15/2016 13:03:46" />
+    <file relUrl="bin/ChilkatDotNet2.dll" publishTime="07/15/2015 11:07:30" />
+    <file relUrl="bin/SelloDigital.dll" publishTime="07/15/2015 11:07:30" />
+    <file relUrl="bin/CER/00001000000201679889.cer" publishTime="03/10/2016 13:57:14" />
+  </publishTarget>
+  <publishTarget publishUrl="C:\Users\carellano\Desktop\WSValidarUpgrade\">
+    <file relUrl="servicioValidacion.asmx" publishTime="07/15/2015 11:07:30" />
+    <file relUrl="bin/CER/00001000000201748120.cer" publishTime="03/10/2016 13:58:08" />
+    <file relUrl="bin/WSValidador2.dll" publishTime="03/10/2016 16:06:43" />
+    <file relUrl="Web.config" publishTime="03/10/2016 16:52:14" />
+    <file relUrl="bin/WSValidador2.xml" publishTime="03/10/2016 16:06:43" />
+    <file relUrl="bin/WSValidador2.pdb" publishTime="03/10/2016 16:06:43" />
+    <file relUrl="bin/ChilkatDotNet2.dll" publishTime="07/15/2015 11:07:30" />
+    <file relUrl="bin/SelloDigital.dll" publishTime="07/15/2015 11:07:30" />
+    <file relUrl="bin/CER/00001000000201679889.cer" publishTime="03/10/2016 13:57:14" />
+  </publishTarget>
+</publishData>

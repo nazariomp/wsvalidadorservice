@@ -1,0 +1,1 @@
+﻿<%@ WebService Language="VB" CodeBehind="servicioValidacion.asmx.vb" Class="WSUpgrade.servicioValidacion" %>

@@ -1,0 +1,68 @@
+D:\MisDocumentos\Proyectos\WSValidador\WSUpgrade\bin\WSUpgrade.dll
+D:\MisDocumentos\Proyectos\WSValidador\WSUpgrade\bin\WSUpgrade.pdb
+D:\MisDocumentos\Proyectos\WSValidador\WSUpgrade\bin\WSUpgrade.xml
+D:\MisDocumentos\Proyectos\WSValidador\WSUpgrade\bin\SelloDigital.dll
+D:\MisDocumentos\Proyectos\WSValidador\WSUpgrade\bin\ChilkatDotNet2.dll
+D:\MisDocumentos\Proyectos\WSValidador\WSUpgrade\obj\Debug\ResolveAssemblyReference.cache
+D:\MisDocumentos\Proyectos\WSValidador\WSUpgrade\obj\Debug\WSUpgrade.Resources.resources
+D:\MisDocumentos\Proyectos\WSValidador\WSUpgrade\obj\Debug\WSUpgrade.vbproj.GenerateResource.Cache
+D:\MisDocumentos\Proyectos\WSValidador\WSUpgrade\obj\Debug\WSUpgrade.dll
+D:\MisDocumentos\Proyectos\WSValidador\WSUpgrade\obj\Debug\WSUpgrade.xml
+D:\MisDocumentos\Proyectos\WSValidador\WSUpgrade\obj\Debug\WSUpgrade.pdb
+C:\Users\carellano\Documents\Proyectos\WSValidador\WSUpgrade\bin\WSUpgrade.dll
+C:\Users\carellano\Documents\Proyectos\WSValidador\WSUpgrade\bin\WSUpgrade.pdb
+C:\Users\carellano\Documents\Proyectos\WSValidador\WSUpgrade\bin\WSUpgrade.xml
+C:\Users\carellano\Documents\Proyectos\WSValidador\WSUpgrade\bin\ChilkatDotNet2.dll
+C:\Users\carellano\Documents\Proyectos\WSValidador\WSUpgrade\bin\SelloDigital.dll
+C:\Users\carellano\Documents\Proyectos\WSValidador\WSUpgrade\bin\WSValidador.dll
+C:\Users\carellano\Documents\Proyectos\WSValidador\WSUpgrade\bin\WSValidador.pdb
+C:\Users\carellano\Documents\Proyectos\WSValidador\WSUpgrade\bin\WSValidador.XmlSerializers.dll
+C:\Users\carellano\Documents\Proyectos\WSValidador\WSUpgrade\obj\Debug\WSUpgrade.vbprojResolveAssemblyReference.cache
+C:\Users\carellano\Documents\Proyectos\WSValidador\WSUpgrade\obj\Debug\WSUpgrade.Resources.resources
+C:\Users\carellano\Documents\Proyectos\WSValidador\WSUpgrade\obj\Debug\WSUpgrade.vbproj.GenerateResource.Cache
+C:\Users\carellano\Documents\Proyectos\WSValidador\WSUpgrade\obj\Debug\WSUpgrade.dll
+C:\Users\carellano\Documents\Proyectos\WSValidador\WSUpgrade\obj\Debug\WSUpgrade.xml
+C:\Users\carellano\Documents\Proyectos\WSValidador\WSUpgrade\obj\Debug\WSUpgrade.pdb
+C:\Proyectos Endorse\WSValidador\WSUpgrade\bin\WSUpgrade.dll
+C:\Proyectos Endorse\WSValidador\WSUpgrade\bin\WSUpgrade.pdb
+C:\Proyectos Endorse\WSValidador\WSUpgrade\bin\WSUpgrade.xml
+C:\Proyectos Endorse\WSValidador\WSUpgrade\bin\ChilkatDotNet2.dll
+C:\Proyectos Endorse\WSValidador\WSUpgrade\bin\SelloDigital.dll
+C:\Proyectos Endorse\WSValidador\WSUpgrade\bin\WSValidador.dll
+C:\Proyectos Endorse\WSValidador\WSUpgrade\bin\WSValidador.pdb
+C:\Proyectos Endorse\WSValidador\WSUpgrade\bin\WSValidador.XmlSerializers.dll
+C:\Proyectos Endorse\WSValidador\WSUpgrade\obj\Debug\WSUpgrade.vbprojResolveAssemblyReference.cache
+C:\Proyectos Endorse\WSValidador\WSUpgrade\obj\Debug\WSUpgrade.Resources.resources
+C:\Proyectos Endorse\WSValidador\WSUpgrade\obj\Debug\WSUpgrade.vbproj.GenerateResource.Cache
+C:\Proyectos Endorse\WSValidador\WSUpgrade\obj\Debug\WSUpgrade.dll
+C:\Proyectos Endorse\WSValidador\WSUpgrade\obj\Debug\WSUpgrade.xml
+C:\Proyectos Endorse\WSValidador\WSUpgrade\obj\Debug\WSUpgrade.pdb
+C:\GitLab\wsvalidador\WSUpgrade\bin\WSUpgrade.dll
+C:\GitLab\wsvalidador\WSUpgrade\bin\WSUpgrade.pdb
+C:\GitLab\wsvalidador\WSUpgrade\bin\WSUpgrade.xml
+C:\GitLab\wsvalidador\WSUpgrade\bin\ChilkatDotNet2.dll
+C:\GitLab\wsvalidador\WSUpgrade\bin\SelloDigital.dll
+C:\GitLab\wsvalidador\WSUpgrade\bin\WSValidador.dll
+C:\GitLab\wsvalidador\WSUpgrade\bin\WSValidador.pdb
+C:\GitLab\wsvalidador\WSUpgrade\bin\WSValidador.XmlSerializers.dll
+C:\GitLab\wsvalidador\WSUpgrade\obj\Debug\WSUpgrade.vbprojResolveAssemblyReference.cache
+C:\GitLab\wsvalidador\WSUpgrade\obj\Debug\WSUpgrade.Resources.resources
+C:\GitLab\wsvalidador\WSUpgrade\obj\Debug\WSUpgrade.vbproj.GenerateResource.Cache
+C:\GitLab\wsvalidador\WSUpgrade\obj\Debug\WSUpgrade.dll
+C:\GitLab\wsvalidador\WSUpgrade\obj\Debug\WSUpgrade.xml
+C:\GitLab\wsvalidador\WSUpgrade\obj\Debug\WSUpgrade.pdb
+C:\GitLab\wsvalidadorservice\WSUpgrade\bin\WSUpgrade.dll
+C:\GitLab\wsvalidadorservice\WSUpgrade\bin\WSUpgrade.pdb
+C:\GitLab\wsvalidadorservice\WSUpgrade\bin\WSUpgrade.xml
+C:\GitLab\wsvalidadorservice\WSUpgrade\bin\ChilkatDotNet2.dll
+C:\GitLab\wsvalidadorservice\WSUpgrade\bin\Newtonsoft.Json.dll
+C:\GitLab\wsvalidadorservice\WSUpgrade\bin\SelloDigital.dll
+C:\GitLab\wsvalidadorservice\WSUpgrade\bin\WSValidador.dll
+C:\GitLab\wsvalidadorservice\WSUpgrade\bin\WSValidador.pdb
+C:\GitLab\wsvalidadorservice\WSUpgrade\bin\WSValidador.XmlSerializers.dll
+C:\GitLab\wsvalidadorservice\WSUpgrade\obj\Debug\WSUpgrade.vbprojResolveAssemblyReference.cache
+C:\GitLab\wsvalidadorservice\WSUpgrade\obj\Debug\WSUpgrade.Resources.resources
+C:\GitLab\wsvalidadorservice\WSUpgrade\obj\Debug\WSUpgrade.vbproj.GenerateResource.Cache
+C:\GitLab\wsvalidadorservice\WSUpgrade\obj\Debug\WSUpgrade.dll
+C:\GitLab\wsvalidadorservice\WSUpgrade\obj\Debug\WSUpgrade.xml
+C:\GitLab\wsvalidadorservice\WSUpgrade\obj\Debug\WSUpgrade.pdb

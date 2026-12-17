@@ -1,0 +1,45 @@
+C:\Users\carellano\Documents\Proyectos\WSValidador\WS_StressTest\bin\Debug\XML\xml.xml
+C:\Users\carellano\Documents\Proyectos\WSValidador\WS_StressTest\bin\Debug\WS_StressTest.exe.config
+C:\Users\carellano\Documents\Proyectos\WSValidador\WS_StressTest\bin\Debug\WS_StressTest.exe
+C:\Users\carellano\Documents\Proyectos\WSValidador\WS_StressTest\bin\Debug\WS_StressTest.pdb
+C:\Users\carellano\Documents\Proyectos\WSValidador\WS_StressTest\bin\Debug\WS_StressTest.xml
+C:\Users\carellano\Documents\Proyectos\WSValidador\WS_StressTest\obj\Debug\WS_StressTest.frmPrincipal.resources
+C:\Users\carellano\Documents\Proyectos\WSValidador\WS_StressTest\obj\Debug\WS_StressTest.Resources.resources
+C:\Users\carellano\Documents\Proyectos\WSValidador\WS_StressTest\obj\Debug\WS_StressTest.vbproj.GenerateResource.Cache
+C:\Users\carellano\Documents\Proyectos\WSValidador\WS_StressTest\obj\Debug\WS_StressTest.exe
+C:\Users\carellano\Documents\Proyectos\WSValidador\WS_StressTest\obj\Debug\WS_StressTest.xml
+C:\Users\carellano\Documents\Proyectos\WSValidador\WS_StressTest\obj\Debug\WS_StressTest.pdb
+C:\Users\carellano\Documents\Proyectos\WSValidador\WS_StressTest\bin\Debug\WS_StressTest.exe.manifest
+C:\Users\carellano\Documents\Proyectos\WSValidador\WS_StressTest\bin\Debug\WS_StressTest.application
+C:\Users\carellano\Documents\Proyectos\WSValidador\WS_StressTest\obj\Debug\WS_StressTest.exe.manifest
+C:\Users\carellano\Documents\Proyectos\WSValidador\WS_StressTest\obj\Debug\WS_StressTest.application
+C:\Proyectos Endorse\WSValidador\WS_StressTest\bin\Debug\XML\xml.xml
+C:\Proyectos Endorse\WSValidador\WS_StressTest\bin\Debug\WS_StressTest.exe.config
+C:\Proyectos Endorse\WSValidador\WS_StressTest\bin\Debug\WS_StressTest.exe.manifest
+C:\Proyectos Endorse\WSValidador\WS_StressTest\bin\Debug\WS_StressTest.application
+C:\Proyectos Endorse\WSValidador\WS_StressTest\bin\Debug\WS_StressTest.exe
+C:\Proyectos Endorse\WSValidador\WS_StressTest\bin\Debug\WS_StressTest.pdb
+C:\Proyectos Endorse\WSValidador\WS_StressTest\bin\Debug\WS_StressTest.xml
+C:\Proyectos Endorse\WSValidador\WS_StressTest\obj\Debug\WS_StressTest.frmPrincipal.resources
+C:\Proyectos Endorse\WSValidador\WS_StressTest\obj\Debug\WS_StressTest.Resources.resources
+C:\Proyectos Endorse\WSValidador\WS_StressTest\obj\Debug\WS_StressTest.vbproj.GenerateResource.Cache
+C:\Proyectos Endorse\WSValidador\WS_StressTest\obj\Debug\WS_StressTest.exe.manifest
+C:\Proyectos Endorse\WSValidador\WS_StressTest\obj\Debug\WS_StressTest.application
+C:\Proyectos Endorse\WSValidador\WS_StressTest\obj\Debug\WS_StressTest.exe
+C:\Proyectos Endorse\WSValidador\WS_StressTest\obj\Debug\WS_StressTest.xml
+C:\Proyectos Endorse\WSValidador\WS_StressTest\obj\Debug\WS_StressTest.pdb
+C:\GitLab\wsvalidadorservice\WS_StressTest\bin\Debug\XML\xml.xml
+C:\GitLab\wsvalidadorservice\WS_StressTest\bin\Debug\WS_StressTest.exe.config
+C:\GitLab\wsvalidadorservice\WS_StressTest\bin\Debug\WS_StressTest.exe.manifest
+C:\GitLab\wsvalidadorservice\WS_StressTest\bin\Debug\WS_StressTest.application
+C:\GitLab\wsvalidadorservice\WS_StressTest\bin\Debug\WS_StressTest.exe
+C:\GitLab\wsvalidadorservice\WS_StressTest\bin\Debug\WS_StressTest.pdb
+C:\GitLab\wsvalidadorservice\WS_StressTest\bin\Debug\WS_StressTest.xml
+C:\GitLab\wsvalidadorservice\WS_StressTest\obj\Debug\WS_StressTest.frmPrincipal.resources
+C:\GitLab\wsvalidadorservice\WS_StressTest\obj\Debug\WS_StressTest.Resources.resources
+C:\GitLab\wsvalidadorservice\WS_StressTest\obj\Debug\WS_StressTest.vbproj.GenerateResource.Cache
+C:\GitLab\wsvalidadorservice\WS_StressTest\obj\Debug\WS_StressTest.exe.manifest
+C:\GitLab\wsvalidadorservice\WS_StressTest\obj\Debug\WS_StressTest.application
+C:\GitLab\wsvalidadorservice\WS_StressTest\obj\Debug\WS_StressTest.exe
+C:\GitLab\wsvalidadorservice\WS_StressTest\obj\Debug\WS_StressTest.xml
+C:\GitLab\wsvalidadorservice\WS_StressTest\obj\Debug\WS_StressTest.pdb

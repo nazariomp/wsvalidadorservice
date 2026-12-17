@@ -1,0 +1,5 @@
+SCC = This is a Source Code Control file
+
+[WindowsApplication1.vbproj]
+SCC_Aux_Path = "\\servidor1\vss"
+SCC_Project_Name = "$/ValidacionFacturas/WSValidador.root/WSValidador/WindowsApplication1", MDMAAAAA

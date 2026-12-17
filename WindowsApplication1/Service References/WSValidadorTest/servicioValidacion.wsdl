@@ -1,0 +1,111 @@
+<?xml version="1.0" encoding="utf-8"?>
+<wsdl:definitions xmlns:soapenc="http://schemas.xmlsoap.org/soap/encoding/" xmlns:mime="http://schemas.xmlsoap.org/wsdl/mime/" xmlns:tns="http://tempuri.org/" xmlns:s="http://www.w3.org/2001/XMLSchema" xmlns:soap="http://schemas.xmlsoap.org/wsdl/soap/" xmlns:tm="http://microsoft.com/wsdl/mime/textMatching/" xmlns:http="http://schemas.xmlsoap.org/wsdl/http/" xmlns:soap12="http://schemas.xmlsoap.org/wsdl/soap12/" targetNamespace="http://tempuri.org/" xmlns:wsdl="http://schemas.xmlsoap.org/wsdl/">
+  <wsdl:types>
+    <s:schema elementFormDefault="qualified" targetNamespace="http://tempuri.org/">
+      <s:element name="ValidarFactura">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="Factura" type="s:string" />
+            <s:element minOccurs="1" maxOccurs="1" name="version" type="s:decimal" />
+            <s:element minOccurs="0" maxOccurs="1" name="AccountCode" type="s:string" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="ValidarFacturaResponse">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="ValidarFacturaResult" type="s:string" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="GETListadoRFCs">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="AccountCode" type="s:string" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="GETListadoRFCsResponse">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="GETListadoRFCsResult" type="s:string" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+    </s:schema>
+  </wsdl:types>
+  <wsdl:message name="ValidarFacturaSoapIn">
+    <wsdl:part name="parameters" element="tns:ValidarFactura" />
+  </wsdl:message>
+  <wsdl:message name="ValidarFacturaSoapOut">
+    <wsdl:part name="parameters" element="tns:ValidarFacturaResponse" />
+  </wsdl:message>
+  <wsdl:message name="GETListadoRFCsSoapIn">
+    <wsdl:part name="parameters" element="tns:GETListadoRFCs" />
+  </wsdl:message>
+  <wsdl:message name="GETListadoRFCsSoapOut">
+    <wsdl:part name="parameters" element="tns:GETListadoRFCsResponse" />
+  </wsdl:message>
+  <wsdl:portType name="servicioValidacionSoap">
+    <wsdl:operation name="ValidarFactura">
+      <wsdl:documentation xmlns:wsdl="http://schemas.xmlsoap.org/wsdl/">Valida un comprobante CFDI</wsdl:documentation>
+      <wsdl:input message="tns:ValidarFacturaSoapIn" />
+      <wsdl:output message="tns:ValidarFacturaSoapOut" />
+    </wsdl:operation>
+    <wsdl:operation name="GETListadoRFCs">
+      <wsdl:documentation xmlns:wsdl="http://schemas.xmlsoap.org/wsdl/">Obtiene el listado de RFCs</wsdl:documentation>
+      <wsdl:input message="tns:GETListadoRFCsSoapIn" />
+      <wsdl:output message="tns:GETListadoRFCsSoapOut" />
+    </wsdl:operation>
+  </wsdl:portType>
+  <wsdl:binding name="servicioValidacionSoap" type="tns:servicioValidacionSoap">
+    <soap:binding transport="http://schemas.xmlsoap.org/soap/http" />
+    <wsdl:operation name="ValidarFactura">
+      <soap:operation soapAction="http://tempuri.org/ValidarFactura" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GETListadoRFCs">
+      <soap:operation soapAction="http://tempuri.org/GETListadoRFCs" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+  </wsdl:binding>
+  <wsdl:binding name="servicioValidacionSoap12" type="tns:servicioValidacionSoap">
+    <soap12:binding transport="http://schemas.xmlsoap.org/soap/http" />
+    <wsdl:operation name="ValidarFactura">
+      <soap12:operation soapAction="http://tempuri.org/ValidarFactura" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GETListadoRFCs">
+      <soap12:operation soapAction="http://tempuri.org/GETListadoRFCs" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+  </wsdl:binding>
+  <wsdl:service name="servicioValidacion">
+    <wsdl:port name="servicioValidacionSoap" binding="tns:servicioValidacionSoap">
+      <soap:address location="http://localhost:57636/servicioValidacion.asmx" />
+    </wsdl:port>
+    <wsdl:port name="servicioValidacionSoap12" binding="tns:servicioValidacionSoap12">
+      <soap12:address location="http://localhost:57636/servicioValidacion.asmx" />
+    </wsdl:port>
+  </wsdl:service>
+</wsdl:definitions>

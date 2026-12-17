@@ -1,0 +1,37 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<publishData>
+  <publishProfile publishUrl="C:\temp\wsvalidador" deleteExistingFiles="False" ftpAnonymousLogin="False" ftpPassiveMode="True" msdeploySite="" msdeploySiteID="" msdeployRemoteSitePhysicalPath="" msdeployAllowUntrustedCertificate="False" msdeploySkipExtraFilesOnServer="True" msdeployMarkAsApp="False" profileName="Profile1" publishMethod="FileSystem" replaceMatchingFiles="True" userName="" savePWD="False" userPWD="" SelectedForPublish="True">
+    <file relUrl="bin/WSValidador.pdb" publishTime="02/10/2023 17:07:39" />
+    <file relUrl="bin/WSValidador.XmlSerializers.dll" publishTime="03/28/2018 12:52:23" />
+    <file relUrl="bin/WSValidador.dll" publishTime="02/10/2023 17:07:39" />
+    <file relUrl="Files/pfic.xslt" publishTime="01/07/2022 16:58:19" />
+    <file relUrl="Files/CFDIRegistroFiscal.xslt" publishTime="01/07/2022 16:48:06" />
+    <file relUrl="Files/pagoenespecie.xslt" publishTime="01/07/2022 16:57:15" />
+    <file relUrl="bin/SelloDigital.dll" publishTime="03/28/2018 12:52:23" />
+    <file relUrl="bin/ChilkatDotNet2.dll" publishTime="03/28/2018 12:52:23" />
+    <file relUrl="Files/TuristaPasajeroExtranjero.xslt" publishTime="01/07/2022 16:59:58" />
+    <file relUrl="Files/valesdedespensa.xslt" publishTime="01/07/2022 17:00:23" />
+    <file relUrl="bin/WSUpgrade.xml" publishTime="02/10/2023 17:13:39" />
+    <file relUrl="servicioValidacion.asmx" publishTime="03/28/2018 12:52:23" />
+    <file relUrl="DLLS/ChilkatDotNet2.dll" publishTime="03/28/2018 12:52:23" />
+    <file relUrl="Files/ventavehiculos11.xslt" publishTime="01/07/2022 17:01:34" />
+    <file relUrl="Files/iedu.xslt" publishTime="01/07/2022 16:53:08" />
+    <file relUrl="Files/aerolineas.xslt" publishTime="01/07/2022 16:45:23" />
+    <file relUrl="bin/WSUpgrade.pdb" publishTime="02/10/2023 17:13:39" />
+    <file relUrl="Files/detallista.xslt" publishTime="01/07/2022 16:49:57" />
+    <file relUrl="Files/utilerias.xslt" publishTime="01/07/2022 17:03:11" />
+    <file relUrl="Files/Pagos10.xslt" publishTime="01/07/2022 16:57:54" />
+    <file relUrl="Files/consumodecombustibles.xslt" publishTime="01/07/2022 16:49:09" />
+    <file relUrl="Files/terceros11.xslt" publishTime="01/07/2022 16:59:34" />
+    <file relUrl="Files/donat11.xslt" publishTime="01/02/2022 10:00:25" />
+    <file relUrl="Files/cadenaoriginal_3_3.xslt" publishTime="01/07/2022 16:19:20" />
+    <file relUrl="Files/leyendasFisc.xslt" publishTime="01/07/2022 16:55:11" />
+    <file relUrl="Files/implocal.xslt" publishTime="01/07/2022 16:53:36" />
+    <file relUrl="Files/cadenaoriginal_TFD_1_1.xslt" publishTime="01/10/2022 10:31:40" />
+    <file relUrl="Files/notariospublicos.xslt" publishTime="01/07/2022 16:56:12" />
+    <file relUrl="Files/divisas.xslt" publishTime="01/07/2022 16:50:23" />
+    <file relUrl="bin/WSUpgrade.dll" publishTime="02/10/2023 17:13:39" />
+    <file relUrl="Web.config" publishTime="02/08/2023 19:48:06" />
+    <file relUrl="bin/Newtonsoft.Json.dll" publishTime="02/16/2022 09:49:13" />
+  </publishProfile>
+</publishData>

@@ -1,0 +1,10 @@
+C:\Users\carellano\Documents\Proyectos\WSValidador\SelloDigital\bin\Release\SelloDigital.dll
+C:\Users\carellano\Documents\Proyectos\WSValidador\SelloDigital\bin\Release\SelloDigital.pdb
+C:\Users\carellano\Documents\Proyectos\WSValidador\SelloDigital\bin\Release\SelloDigital.xml
+C:\Users\carellano\Documents\Proyectos\WSValidador\SelloDigital\bin\Release\ChilkatDotNet2.dll
+C:\Users\carellano\Documents\Proyectos\WSValidador\SelloDigital\obj\Release\SelloDigital.Resources.resources
+C:\Users\carellano\Documents\Proyectos\WSValidador\SelloDigital\obj\Release\SelloDigital.vbproj.GenerateResource.Cache
+C:\Users\carellano\Documents\Proyectos\WSValidador\SelloDigital\obj\Release\SelloDigital.dll
+C:\Users\carellano\Documents\Proyectos\WSValidador\SelloDigital\obj\Release\SelloDigital.xml
+C:\Users\carellano\Documents\Proyectos\WSValidador\SelloDigital\obj\Release\SelloDigital.pdb
+C:\Users\carellano\Documents\Proyectos\WSValidador\SelloDigital\obj\Release\SelloDigital.vbprojResolveAssemblyReference.cache

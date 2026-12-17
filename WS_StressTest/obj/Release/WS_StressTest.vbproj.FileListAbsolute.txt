@@ -1,0 +1,51 @@
+C:\Users\Rene\Documents\WS Validacion\WSValidador\WS_StressTest\bin\Release\XML\xml.xml
+C:\Users\Rene\Documents\WS Validacion\WSValidador\WS_StressTest\bin\Release\WS_StressTest.exe.config
+C:\Users\Rene\Documents\WS Validacion\WSValidador\WS_StressTest\bin\Release\WS_StressTest.exe
+C:\Users\Rene\Documents\WS Validacion\WSValidador\WS_StressTest\bin\Release\WS_StressTest.pdb
+C:\Users\Rene\Documents\WS Validacion\WSValidador\WS_StressTest\bin\Release\WS_StressTest.xml
+C:\Users\Rene\Documents\WS Validacion\WSValidador\WS_StressTest\obj\Release\ResolveAssemblyReference.cache
+C:\Users\Rene\Documents\WS Validacion\WSValidador\WS_StressTest\obj\Release\WS_StressTest.frmPrincipal.resources
+C:\Users\Rene\Documents\WS Validacion\WSValidador\WS_StressTest\obj\Release\WS_StressTest.Resources.resources
+C:\Users\Rene\Documents\WS Validacion\WSValidador\WS_StressTest\obj\Release\WS_StressTest.vbproj.GenerateResource.Cache
+C:\Users\Rene\Documents\WS Validacion\WSValidador\WS_StressTest\obj\Release\WS_StressTest.exe
+C:\Users\Rene\Documents\WS Validacion\WSValidador\WS_StressTest\obj\Release\WS_StressTest.xml
+C:\Users\Rene\Documents\WS Validacion\WSValidador\WS_StressTest\obj\Release\WS_StressTest.pdb
+D:\MisDocumentos\Proyectos\WSValidador\WS_StressTest\bin\Release\XML\xml.xml
+D:\MisDocumentos\Proyectos\WSValidador\WS_StressTest\bin\Release\WS_StressTest.exe.config
+D:\MisDocumentos\Proyectos\WSValidador\WS_StressTest\bin\Release\WS_StressTest.exe
+D:\MisDocumentos\Proyectos\WSValidador\WS_StressTest\bin\Release\WS_StressTest.pdb
+D:\MisDocumentos\Proyectos\WSValidador\WS_StressTest\bin\Release\WS_StressTest.xml
+D:\MisDocumentos\Proyectos\WSValidador\WS_StressTest\obj\Release\ResolveAssemblyReference.cache
+D:\MisDocumentos\Proyectos\WSValidador\WS_StressTest\obj\Release\WS_StressTest.frmPrincipal.resources
+D:\MisDocumentos\Proyectos\WSValidador\WS_StressTest\obj\Release\WS_StressTest.Resources.resources
+D:\MisDocumentos\Proyectos\WSValidador\WS_StressTest\obj\Release\WS_StressTest.vbproj.GenerateResource.Cache
+D:\MisDocumentos\Proyectos\WSValidador\WS_StressTest\obj\Release\WS_StressTest.exe
+D:\MisDocumentos\Proyectos\WSValidador\WS_StressTest\obj\Release\WS_StressTest.xml
+D:\MisDocumentos\Proyectos\WSValidador\WS_StressTest\obj\Release\WS_StressTest.pdb
+G:\MisDocumentos\Proyectos\WSValidador\WS_StressTest\bin\Release\XML\xml.xml
+G:\MisDocumentos\Proyectos\WSValidador\WS_StressTest\bin\Release\WS_StressTest.exe.config
+G:\MisDocumentos\Proyectos\WSValidador\WS_StressTest\bin\Release\WS_StressTest.exe
+G:\MisDocumentos\Proyectos\WSValidador\WS_StressTest\bin\Release\WS_StressTest.pdb
+G:\MisDocumentos\Proyectos\WSValidador\WS_StressTest\bin\Release\WS_StressTest.xml
+G:\MisDocumentos\Proyectos\WSValidador\WS_StressTest\obj\Release\ResolveAssemblyReference.cache
+G:\MisDocumentos\Proyectos\WSValidador\WS_StressTest\obj\Release\WS_StressTest.frmPrincipal.resources
+G:\MisDocumentos\Proyectos\WSValidador\WS_StressTest\obj\Release\WS_StressTest.Resources.resources
+G:\MisDocumentos\Proyectos\WSValidador\WS_StressTest\obj\Release\WS_StressTest.vbproj.GenerateResource.Cache
+G:\MisDocumentos\Proyectos\WSValidador\WS_StressTest\obj\Release\WS_StressTest.exe
+G:\MisDocumentos\Proyectos\WSValidador\WS_StressTest\obj\Release\WS_StressTest.xml
+G:\MisDocumentos\Proyectos\WSValidador\WS_StressTest\obj\Release\WS_StressTest.pdb
+C:\Users\carellano\Documents\Proyectos\WSValidador\WS_StressTest\bin\Release\XML\xml.xml
+C:\Users\carellano\Documents\Proyectos\WSValidador\WS_StressTest\bin\Release\WS_StressTest.exe.config
+C:\Users\carellano\Documents\Proyectos\WSValidador\WS_StressTest\bin\Release\WS_StressTest.exe
+C:\Users\carellano\Documents\Proyectos\WSValidador\WS_StressTest\bin\Release\WS_StressTest.pdb
+C:\Users\carellano\Documents\Proyectos\WSValidador\WS_StressTest\bin\Release\WS_StressTest.xml
+C:\Users\carellano\Documents\Proyectos\WSValidador\WS_StressTest\obj\Release\WS_StressTest.frmPrincipal.resources
+C:\Users\carellano\Documents\Proyectos\WSValidador\WS_StressTest\obj\Release\WS_StressTest.Resources.resources
+C:\Users\carellano\Documents\Proyectos\WSValidador\WS_StressTest\obj\Release\WS_StressTest.vbproj.GenerateResource.Cache
+C:\Users\carellano\Documents\Proyectos\WSValidador\WS_StressTest\obj\Release\WS_StressTest.exe
+C:\Users\carellano\Documents\Proyectos\WSValidador\WS_StressTest\obj\Release\WS_StressTest.xml
+C:\Users\carellano\Documents\Proyectos\WSValidador\WS_StressTest\obj\Release\WS_StressTest.pdb
+C:\Users\carellano\Documents\Proyectos\WSValidador\WS_StressTest\bin\Release\WS_StressTest.exe.manifest
+C:\Users\carellano\Documents\Proyectos\WSValidador\WS_StressTest\bin\Release\WS_StressTest.application
+C:\Users\carellano\Documents\Proyectos\WSValidador\WS_StressTest\obj\Release\WS_StressTest.exe.manifest
+C:\Users\carellano\Documents\Proyectos\WSValidador\WS_StressTest\obj\Release\WS_StressTest.application
